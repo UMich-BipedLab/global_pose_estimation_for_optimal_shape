@@ -1,0 +1,2 @@
+classdef Copyable < handle
+end
